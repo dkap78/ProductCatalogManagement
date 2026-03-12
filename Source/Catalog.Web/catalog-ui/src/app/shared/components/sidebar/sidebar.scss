@@ -1,0 +1,11 @@
+.sidebar {
+  width: 240px;
+  background: white;
+  border-right: 1px solid #eee;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}

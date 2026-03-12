@@ -3,3 +3,5 @@
 /Source/Catalog.API/obj
 /Source/Catalog.Tools/bin
 /Source/Catalog.Tools/obj
+/Source/Catalog.Web/catalog-ui/node_modules
+Source/Catalog.Web/catalog-ui/package-lock.json

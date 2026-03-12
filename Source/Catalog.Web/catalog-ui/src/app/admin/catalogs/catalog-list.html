@@ -1,0 +1,17 @@
+<section>
+
+  <h2>Catalogs</h2>
+
+  @for (catalog of catalogs(); track catalog.catalogId) {
+
+    <mat-card>
+
+      <h3>{{catalog.catalogCode}}</h3>
+
+      <p>{{catalog.customerName}}</p>
+
+    </mat-card>
+
+  }
+
+</section>

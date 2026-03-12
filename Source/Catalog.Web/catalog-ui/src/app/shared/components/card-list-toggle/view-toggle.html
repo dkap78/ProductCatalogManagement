@@ -1,0 +1,21 @@
+<mat-button-toggle-group
+  [value]="current()"
+  aria-label="View mode">
+
+  <mat-button-toggle
+    value="card"
+    (click)="setView('card')">
+
+    Cards
+
+  </mat-button-toggle>
+
+  <mat-button-toggle
+    value="list"
+    (click)="setView('list')">
+
+    List
+
+  </mat-button-toggle>
+
+</mat-button-toggle-group>

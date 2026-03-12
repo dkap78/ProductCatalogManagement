@@ -1,0 +1,21 @@
+<h2>Create Catalog</h2>
+
+<view-toggle (viewChange)="change($event)"></view-toggle>
+
+@if (view() === 'card') {
+
+  <div class="grid">
+    Product Cards
+  </div>
+
+}
+
+@if (view() === 'list') {
+
+  <table>
+    <tr>
+      <th>Product</th>
+    </tr>
+  </table>
+
+}

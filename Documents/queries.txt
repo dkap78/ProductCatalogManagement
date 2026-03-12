@@ -1,0 +1,14 @@
+Queries
+========
+
+Currency
+---------
+1. Product SupplierPrice will always be in RMB OR it can be in either RMB or INR ?
+2. If SupplierPrice is in RMB, the whether SellingPrice will be in RMB or INR ?
+3. In your excel currency for TOKEN is in RMB, so can it be in INR or alwasy in RMB ?
+
+
+Session
+--------
+1. Currently customer will login using link provided by application which is linked to particular catalog. So if customer is repeast customer, then he will not be able to see his past catalogs.
+
